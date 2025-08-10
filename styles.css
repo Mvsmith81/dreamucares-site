@@ -1,0 +1,388 @@
+/*
+ * Styles for the DreamU Cares prototype website.  
+ * This stylesheet uses DreamU’s brand palette of purples and pinks to
+ * create a soothing, professional look. It also defines responsive
+ * layouts so the pages render well on both desktop and mobile devices.  
+ */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  line-height: 1.5;
+  color: #2F1B47; /* dark text colour */
+}
+
+/* Utility classes */
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+.btn-primary,
+.btn-secondary {
+  display: inline-block;
+  padding: 0.6rem 1.4rem;
+  border-radius: 4px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+.btn-primary {
+  background: #9F63E9;
+  color: #ffffff;
+}
+.btn-primary:hover {
+  background: #8448d0;
+}
+.btn-secondary {
+  background: #F79EC7;
+  color: #2F1B47;
+}
+.btn-secondary:hover {
+  background: #e57bb0;
+}
+
+/* Header & navigation */
+header {
+  width: 100%;
+  background: #FFFFFF;
+  border-bottom: 3px solid #e7d6f8;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+.top-bar {
+  background: #9F63E9;
+  color: #ffffff;
+  font-size: 0.8rem;
+  text-align: center;
+  padding: 0.4rem 0;
+}
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.6rem 1rem;
+}
+.navbar .logo {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+.navbar .logo img {
+  height: 40px;
+}
+.navbar nav {
+  display: flex;
+  gap: 1.2rem;
+  align-items: center;
+}
+.navbar nav a {
+  color: #2F1B47;
+  text-decoration: none;
+  font-weight: 600;
+}
+.navbar nav a:hover {
+  color: #9F63E9;
+}
+
+/* Hero section */
+.hero {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  background: linear-gradient(180deg, #F9F7FD 0%, #ffffff 60%);
+  padding: 2rem 0;
+}
+.hero-content {
+  flex: 1 1 45%;
+  padding: 1rem;
+}
+.hero-content h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  color: #9F63E9;
+}
+.hero-content p {
+  font-size: 1.1rem;
+  margin-bottom: 1.5rem;
+  color: #2F1B47;
+}
+.hero-image {
+  flex: 1 1 45%;
+  text-align: right;
+  padding: 1rem;
+}
+.hero-image img {
+  max-width: 100%;
+  border-radius: 8px;
+}
+
+/* Services section */
+.services {
+  background: #F9F7FD;
+  padding: 2rem 0;
+  text-align: center;
+}
+.services h2 {
+  font-size: 2rem;
+  color: #9F63E9;
+  margin-bottom: 1.2rem;
+}
+.service-cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: center;
+}
+.service-cards .card {
+  background: #ffffff;
+  border-radius: 6px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  padding: 1.2rem;
+  flex: 1 1 280px;
+  max-width: 320px;
+}
+.service-cards .card h3 {
+  color: #9F63E9;
+  margin-top: 0;
+}
+.service-cards .card p {
+  font-size: 0.95rem;
+  margin-bottom: 0;
+}
+
+/* Commitment section */
+.commitment {
+  padding: 2rem 0;
+  background: #ffffff;
+  text-align: center;
+}
+.commitment h2 {
+  color: #9F63E9;
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+.commitment-cols {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: center;
+}
+.commitment-cols > div {
+  background: #F9F7FD;
+  padding: 1.2rem;
+  border-radius: 6px;
+  flex: 1 1 280px;
+  max-width: 320px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+.commitment-cols h3 {
+  color: #9F63E9;
+  margin-top: 0;
+}
+.commitment-cols p {
+  font-size: 0.95rem;
+  margin-bottom: 1rem;
+}
+
+/* Contact section */
+.contact {
+  background: #F9F7FD;
+  padding: 2rem 0;
+  text-align: center;
+}
+.contact h2 {
+  color: #9F63E9;
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+.contact form {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+  max-width: 700px;
+  margin: 0 auto;
+}
+.contact input,
+.contact textarea {
+  padding: 0.6rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-family: inherit;
+  font-size: 0.9rem;
+}
+.contact textarea {
+  grid-column: span 2;
+  min-height: 100px;
+  resize: vertical;
+}
+.contact button {
+  grid-column: span 2;
+  max-width: 200px;
+  justify-self: center;
+}
+
+/* Footer */
+footer {
+  background: #9F63E9;
+  color: #ffffff;
+  padding: 2rem 1rem;
+}
+footer .newsletter {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+footer .newsletter h3 {
+  margin-top: 0;
+  font-size: 1.5rem;
+}
+footer .newsletter p {
+  font-size: 0.95rem;
+  margin-bottom: 1rem;
+}
+footer .newsletter form {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+}
+footer .newsletter input {
+  padding: 0.6rem;
+  border: none;
+  border-radius: 4px;
+  font-family: inherit;
+  width: 250px;
+}
+footer .newsletter button {
+  border: none;
+  cursor: pointer;
+}
+footer .social {
+  display: flex;
+  justify-content: center;
+  gap: 0.8rem;
+  margin-bottom: 1rem;
+}
+footer .social a img {
+  width: 24px;
+  height: 24px;
+  filter: invert(1);
+}
+footer p {
+  text-align: center;
+  font-size: 0.8rem;
+  margin: 0;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+  .hero-image {
+    text-align: center;
+  }
+  .navbar nav {
+    flex-wrap: wrap;
+    gap: 0.8rem;
+  }
+  .contact form {
+    grid-template-columns: 1fr;
+  }
+  .contact textarea,
+  .contact button {
+    grid-column: span 1;
+  }
+}
+
+/* About & Insurance pages */
+.about-section,
+.founder-section,
+.insurance-section,
+.insurance-contact {
+  padding: 2rem 0;
+  text-align: center;
+}
+
+/* Alternate backgrounds for about sections to create visual rhythm */
+.about-section:nth-of-type(odd) {
+  background: #F9F7FD;
+}
+
+.about-section h2,
+.founder-section h2,
+.insurance-section h2,
+.insurance-contact h2 {
+  color: #9F63E9;
+  font-size: 1.8rem;
+  margin-bottom: 0.8rem;
+}
+
+.about-section p,
+.founder-section p,
+.insurance-section p,
+.insurance-contact p {
+  max-width: 800px;
+  margin: 0 auto 1.2rem;
+  font-size: 1rem;
+  color: #2F1B47;
+}
+
+/* Founder section styling */
+.founder-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+}
+.founder-wrapper img {
+  width: 200px;
+  height: auto;
+  border-radius: 6px;
+  flex: 0 0 200px;
+}
+.founder-bio {
+  flex: 1 1 300px;
+  text-align: left;
+}
+.founder-bio h3 {
+  color: #9F63E9;
+  margin-top: 0;
+}
+
+/* Insurance plans grid */
+.insurance-logos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  justify-content: center;
+  margin-top: 1.2rem;
+}
+.insurance-logo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 140px;
+  text-align: center;
+}
+.insurance-logo img {
+  max-width: 120px;
+  max-height: 60px;
+  object-fit: contain;
+  margin-bottom: 0.5rem;
+}
+
+/* Responsive adjustments for about & insurance sections */
+@media (max-width: 768px) {
+  .founder-bio {
+    text-align: center;
+  }
+  .founder-wrapper {
+    flex-direction: column;
+  }
+}
